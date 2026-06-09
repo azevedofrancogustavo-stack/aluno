@@ -1,0 +1,31 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+@{
+    ViewBag.Title = "Perfil do Aluno";
+}
+
+<h2>Perfil do Aluno</h2>
+
+<hr />
+
+<p>
+    <strong>Nome:</strong> @ViewBag.Nome
+</p>
+
+<p>
+    <strong>Curso:</strong> @ViewBag.Curso
+</p>
+
+<p>
+    <strong>Semestre:</strong> @ViewBag.Semestre
+</p>
+
+<p>
+    @Html.ActionLink("Ver Detalhes", "Detalhes", new { id = 1 })
+</p>
